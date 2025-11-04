@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env
+env/
+ENV/
+.venv/
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.dylib
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# VS Code & IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Outputs, data, large files (optional - track if you need)
+outputs/
+data/
+
+# Logs
+logs/
+*.log
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Secrets and credentials
+secrets.txt
+credentials.json
+*.pem
+*.key
+
+# Pytest cache
+.pytest_cache/
+
+# coverage
+.coverage
+htmlcov/
+coverage.xml
+
+# Others
+pip-wheel-metadata/
